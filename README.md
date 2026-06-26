@@ -1,7 +1,7 @@
 # CV Line follower
 
 ## Description
-Project for studying robot programming. Turtlebot rides in Gazebo simulator following a line by camera controlled by PID-controller.
+Project for studying robot programming. Turtlebot rides in Gazebo simulator following a line by camera controlled by claasic PID, adaptive PID and SMC-controller.
 Technologies: Python, OpenCV, Gazebo, ROS2.
 
 ## Installation
@@ -42,9 +42,22 @@ python3 ~/{your directory}/turtlebot3_gazebo/src/line_follower.py
 # 5. Enjoy! :)
 ```
 ## Demonstration
+Classic PID-controller
 
 <div align="center">
 <img src="docs/videos/demo.gif" alt="Line following demonstration" width="800">
+</div>
+
+Adaptive PID-controller
+
+<div align="center">
+<img src="docs/videos/demo_adaptive_pid.gif" alt="Line following demonstration" width="800">
+</div>
+
+SMC-controller
+
+<div align="center">
+<img src="docs/videos/demo_smc.gif" alt="Line following demonstration" width="800">
 </div>
 
 ## License
